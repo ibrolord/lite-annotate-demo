@@ -10,6 +10,9 @@ function getUserById(id) {
 
 function formatUserGreeting(id) {
   const user = getUserById(id);
+  if (!user) {
+    return 'Welcome, Guest!';
+  }
   return 'Welcome, ' + user.name + '!'; // TypeError if user is undefined
 }
 
